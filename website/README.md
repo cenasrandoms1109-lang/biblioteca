@@ -1,43 +1,19 @@
-# Website
+# Site da Biblioteca
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Site feito com [Docusaurus](https://docusaurus.io/) que divulga a aplicação de gestão de biblioteca do projeto da UC Ambientes de Desenvolvimento Colaborativo.
 
-## Installation
+## Requisitos
+
+- Node.js 18 ou superior
+
+## Desenvolvimento
+
+Todos os comandos correm dentro da pasta `website/`.
 
 ```bash
 npm install
+npm start
 ```
 
-**Note**: feel free to use the package manager of your choice.
+O site abre em `http://localhost:3000` e atualiza sozinho quando se guardam alterações.
 
-## Local Development
-
-```bash
-npm run start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
-```bash
-npm run build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true npm run deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
