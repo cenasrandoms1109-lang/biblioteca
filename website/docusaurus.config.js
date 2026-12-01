@@ -13,7 +13,6 @@ const config = {
   title: 'Biblioteca',
   tagline: 'Gestão de livros',
   
-  
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
@@ -83,21 +82,18 @@ const config = {
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: 'My Site',
+        title: 'Biblioteca',
         logo: {
-          alt: 'My Site Logo',
+          alt: 'Logótipo da Biblioteca',
           src: 'img/logo.svg',
         },
         items: [
-          {
-            type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
-            position: 'left',
-            label: 'Tutorial',
-          },
+          {to: '/docs/funcionalidades', label: 'Funcionalidades', position: 'left'},
+          {to: '/docs/instalacao', label: 'Instalação', position: 'left'},
+          {to: '/equipa', label: 'Equipa', position: 'left'},
           {to: '/blog', label: 'Blog', position: 'left'},
           {
-            href: 'https://github.com/facebook/docusaurus',
+            href: 'https://github.com/cenasrandoms1109-lang/biblioteca',
             label: 'GitHub',
             position: 'right',
           },
@@ -107,46 +103,21 @@ const config = {
         style: 'dark',
         links: [
           {
-            title: 'Docs',
+            title: 'Projeto',
             items: [
-              {
-                label: 'Tutorial',
-                to: '/docs/intro',
-              },
+              {label: 'Funcionalidades', to: '/docs/funcionalidades'},
+              {label: 'Instalação', to: '/docs/instalacao'},
             ],
           },
           {
-            title: 'Community',
+            title: 'Mais',
             items: [
-              {
-                label: 'Stack Overflow',
-                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-              },
-              {
-                label: 'Discord',
-                href: 'https://discordapp.com/invite/docusaurus',
-              },
-              {
-                label: 'X',
-                href: 'https://x.com/docusaurus',
-              },
-            ],
-          },
-          {
-            title: 'More',
-            items: [
-              {
-                label: 'Blog',
-                to: '/blog',
-              },
-              {
-                label: 'GitHub',
-                href: 'https://github.com/facebook/docusaurus',
-              },
+              {label: 'Blog', to: '/blog'},
+              {label: 'GitHub', href: 'https://github.com/cenasrandoms1109-lang/biblioteca'},
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+        copyright: `Copyright © ${new Date().getFullYear()} João Pedro Balbino, Gonçalo Losada, Diogo Caetano, Kristian Saraiva.`,
       },
       prism: {
         theme: prismThemes.github,
