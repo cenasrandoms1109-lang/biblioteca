@@ -1,0 +1,74 @@
+---
+sidebar_position: 2
+title: Funcionalidades
+---
+
+# Funcionalidades
+
+As funcionalidades seguintes fazem parte da aplicação de gestão da biblioteca.
+
+## Gestão do catálogo
+
+### Registar livros
+
+Permite adicionar um livro ao catálogo com título, autor e ISBN.
+
+- Valida que o título e o autor não estão vazios.
+- Valida que o ISBN contém 10 ou 13 dígitos.
+- Aceita ISBNs escritos com ou sem hífenes e espaços.
+- Impede o registo de ISBNs duplicados.
+
+### Editar livros
+
+Permite alterar o título e o autor de um livro identificado pelo ISBN.
+Os campos deixados vazios mantêm o valor atual.
+
+### Remover livros
+
+Permite remover um livro do catálogo a partir do seu ISBN.
+O sistema comunica quando o livro foi removido ou não foi encontrado.
+
+## Pesquisa
+
+### Pesquisar por título
+
+Procura livros cujo título contenha o termo indicado. A pesquisa ignora
+maiúsculas, minúsculas e acentos.
+
+### Pesquisar por autor
+
+Procura livros cujo autor contenha o termo indicado. A pesquisa ignora
+maiúsculas, minúsculas e acentos.
+
+### Pesquisar por ISBN
+
+Procura um livro pelo seu ISBN. Hífenes e espaços são removidos antes da
+comparação.
+
+## Stock e géneros
+
+### Stock por género
+
+Apresenta o total de exemplares disponíveis em cada género.
+
+### Géneros de um livro
+
+Permite consultar os géneros associados a um livro através do ISBN.
+
+## Menu da aplicação
+
+A aplicação é utilizada através de um menu de consola com opções para
+registar, editar, remover, pesquisar e listar livros.
+
+| Opção | Funcionalidade |
+| --- | --- |
+| 1 | Registar livro |
+| 2 | Editar livro |
+| 3 | Remover livro |
+| 4 | Pesquisar por título |
+| 5 | Pesquisar por autor |
+| 6 | Pesquisar por ISBN |
+| 7 | Consultar stock por género |
+| 8 | Consultar géneros de um livro |
+| 9 | Listar livros |
+| 0 | Sair |
