@@ -1,25 +1,17 @@
-yangshun:
-  name: Yangshun Tay
-  title: Ex-Meta Staff Engineer, Co-founder GreatFrontEnd
-  url: https://linkedin.com/in/yangshun
-  image_url: https://github.com/yangshun.png
-  page: true
-  socials:
-    x: yangshunz
-    linkedin: yangshun
-    github: yangshun
-    newsletter: https://www.greatfrontend.com
-
-slorber:
-  name: Sébastien Lorber
-  title: Docusaurus maintainer
-  url: https://sebastienlorber.com
-  image_url: https://github.com/slorber.png
-  page:
-    # customize the url of the author page at /blog/authors/<permalink>
-    permalink: '/all-sebastien-lorber-articles'
-  socials:
-    x: sebastienlorber
-    linkedin: sebastienlorber
-    github: slorber
-    newsletter: https://thisweekinreact.com
+jp:
+  name: João Pedro Balbino
+  title: Equipa Biblioteca
+  url: https://github.com/jp87balbino-create
+losada:
+  name: Gonçalo Losada
+  title: Equipa Biblioteca
+  url: https://github.com/chaosblast05
+diogo:
+  name: Diogo Caetano
+  title: Equipa Biblioteca
+  url: https://github.com/diogocaettano
+kris:
+  name: Kristian Saraiva
+  title: Equipa Biblioteca
+  url: https://github.com/kristiansaraiva
+  
