@@ -9,7 +9,7 @@ const grupos = [
       {
         nome: 'João Balbino',
         funcao: 'Coordenadora',
-        Descricao: 'Coordenando o projeto e desenvolvendo a pagina de inicio e blog.',
+        descricao: 'Coordenando o projeto e desenvolvendo a estrutura do projecto.',
       },
     ],
   },
@@ -19,17 +19,17 @@ const grupos = [
       {
         nome: 'Gonçalo Losada',
         funcao: 'Programador',
-        Descricao: 'Desenvolvendo a pagina de funcionalidades.',
+        descricao: 'Desenvolvendo a parte da pesquisa e livro.',
       },
       {
         nome: 'Diogo Caetano',
         funcao: 'Programador',
-        Descricao: 'Desenvolvendo a pagina de membros.',
+        descricao: 'Desenvolvendo o catalogo e livros',
       },
       {
         nome: 'Kristian Saraiva',
         funcao: 'Programador',
-        Descricao: 'Desenvolvendo a pagina equipas.',
+        descricao: 'Desenvolvendo a parte dos livros, stocks e menu.',
       }
     ]
   }
