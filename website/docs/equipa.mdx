@@ -28,11 +28,11 @@ desenvolvimento. As responsabilidades de cada pessoa estão ligadas às
 
 **Coordenadora do projeto**
 
-Define a visão do projeto, prioriza tarefas e.
+Define a visão do projeto, prioriza tarefas e denvolveu as bases.
 
 | | |
 | --- | --- |
-| **Áreas** | Gestão, documentação |
+| **Áreas** | Gestão, documentação e Programador |
 | **Contacto** | a94030@ualg.pt |
  acompanha o desenvolvimento
 <details>
@@ -41,34 +41,33 @@ Define a visão do projeto, prioriza tarefas e.
 - Planear as entregas e definir prioridades.
 - Rever e aprovar alterações à documentação.
 - Garantir que as funcionalidades cumprem os requisitos.
+- Fazer bases da biblioteca
 
 </details>
 
   </TabItem>
   <TabItem value="desenvolvimento" label="Desenvolvimento">
 
-### João Costa
+### Diogo Caetano
 
 **Programador**
 
-Responsável pela arquitetura da aplicação e pela revisão de código.
+Responsável pelo desenvolvimento do bases dos livros e stocks do programa.
 
 | | |
 | --- | --- |
-| **Áreas** | Backend, DevOps |
-| **Contacto** | joao.costa@exemplo.pt |
-| **Perfil** | [github.com/joaocosta](https://github.com/joaocosta) |
+| **Áreas** | Backend |
+| **Contacto** | a94030@ualg.pt |
 
 <details>
   <summary>Responsabilidades</summary>
 
-- Definir a estrutura do catálogo e das validações.
-- Rever os pedidos de integração (*pull requests*).
-- Manter a automatização de testes e entregas.
+- desenvolvimento estrutura da classe dos livros e funções
+- desenvolvimento da classe dos stocks e funções
 
 </details>
 
-### Marta Reis
+### Gonçalo Losada
 
 **Programadora**
 
@@ -76,17 +75,36 @@ Trabalha no menu de consola, na experiência de utilização e na acessibilidade
 
 | | |
 | --- | --- |
-| **Áreas** | Frontend, UX |
+| **Áreas** | Frontend|
 | **Contacto** | a94030@ualg.pt |
 
 <details>
   <summary>Responsabilidades</summary>
 
 - Desenhar o fluxo do menu e as mensagens ao utilizador.
-- Implementar a pesquisa por título, autor e ISBN.
-- Testar a aplicação com utilizadores reais.
+- Implementar a pesquisa por título.
 
 </details>
+
+### Kristian Saraiva
+
+**Programadora**
+
+Trabalha na pesquisa e no catálogo.
+
+| | |
+| --- | --- |
+| **Áreas** | Backend|
+| **Contacto** | a94894@ualg.pt |
+
+<details>
+  <summary>Responsabilidades</summary>
+
+- desenvolveu catalogo.
+- Implementar a pesquisa por autor e ISBN.
+
+</details>
+
 
   </TabItem>
 </Tabs>
@@ -96,15 +114,16 @@ Trabalha no menu de consola, na experiência de utilização e na acessibilidade
 A tabela indica quem é a pessoa **responsável (R)** e quem **colabora (C)** em
 cada área da aplicação.
 
-| Funcionalidade | Ana | João | Marta |
-| --- | :---: | :---: | :---: |
-| Registar livros | C | **R** | C |
-| Editar livros | | **R** | C |
-| Remover livros | | **R** | |
-| Pesquisa (título, autor, ISBN) | | C | **R** |
-| Stock por género | C | **R** | |
-| Menu da aplicação | C | | **R** |
-| Documentação | **R** | C | C |
+| Funcionalidade | João | Diogo | Gonçalo | Kristian |
+| --- | :---: | :---: | :---: | :---: |
+| Registar livros | C | **R** | C | C |
+| Editar livros | C | **R** | C | |
+| Remover livros | C | **R** | C | |
+| Pesquisa título | C | C | **R** | C |
+| Pesquisa ( autor, ISBN)| C | C | C | **R** |
+| Stock por género | C | **R** | C |
+| Menu da aplicação | C |  | **R** | C |
+| Documentação | **R** | C | C | C |
 
 ## Como trabalhamos
 
@@ -113,8 +132,5 @@ cada área da aplicação.
 3. O código é revisto por outro membro antes de ser integrado.
 4. A documentação é atualizada em conjunto com a funcionalidade.
 
-:::tip Convenção de branches
-Use nomes descritivos, por exemplo `funcionalidade/pesquisa-isbn` ou
-`correcao/validacao-titulo`.
-:::
+
 
