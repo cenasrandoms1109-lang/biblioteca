@@ -91,7 +91,7 @@ const config = {
         items: [
           {to: '/docs/funcionalidades', label: 'Funcionalidades', position: 'left'},
           {to: '/docs/instalacao', label: 'Instalação', position: 'left'},
-          {to: '/equipa', label: 'Equipa', position: 'left'},
+          {to: '/docs/equipa', label: 'Equipa', position: 'left'},
           {to: '/blog', label: 'Blog', position: 'left'},
           {
             href: 'https://github.com/cenasrandoms1109-lang/biblioteca',

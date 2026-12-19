@@ -1,0 +1,120 @@
+---
+sidebar_position: 3
+title: Equipa
+description: Pessoas, responsabilidades e organização do projeto da biblioteca
+toc_max_heading_level: 3
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Equipa
+
+Esta página apresenta as pessoas responsáveis pela aplicação de gestão da
+biblioteca, o que cada uma faz e como o trabalho está organizado.
+
+:::info Em resumo
+A equipa tem **3 membros**, organizados em **2 grupos**: coordenação e
+desenvolvimento. As responsabilidades de cada pessoa estão ligadas às
+[funcionalidades](./funcionalidades.md) da aplicação.
+:::
+
+## Membros
+
+<Tabs groupId="grupo">
+  <TabItem value="coordenacao" label="Coordenação" default>
+
+### João Balbino
+
+**Coordenadora do projeto**
+
+Define a visão do projeto, prioriza tarefas e.
+
+| | |
+| --- | --- |
+| **Áreas** | Gestão, documentação |
+| **Contacto** | a94030@ualg.pt |
+ acompanha o desenvolvimento
+<details>
+  <summary>Responsabilidades</summary>
+
+- Planear as entregas e definir prioridades.
+- Rever e aprovar alterações à documentação.
+- Garantir que as funcionalidades cumprem os requisitos.
+
+</details>
+
+  </TabItem>
+  <TabItem value="desenvolvimento" label="Desenvolvimento">
+
+### João Costa
+
+**Programador**
+
+Responsável pela arquitetura da aplicação e pela revisão de código.
+
+| | |
+| --- | --- |
+| **Áreas** | Backend, DevOps |
+| **Contacto** | joao.costa@exemplo.pt |
+| **Perfil** | [github.com/joaocosta](https://github.com/joaocosta) |
+
+<details>
+  <summary>Responsabilidades</summary>
+
+- Definir a estrutura do catálogo e das validações.
+- Rever os pedidos de integração (*pull requests*).
+- Manter a automatização de testes e entregas.
+
+</details>
+
+### Marta Reis
+
+**Programadora**
+
+Trabalha no menu de consola, na experiência de utilização e na acessibilidade.
+
+| | |
+| --- | --- |
+| **Áreas** | Frontend, UX |
+| **Contacto** | a94030@ualg.pt |
+
+<details>
+  <summary>Responsabilidades</summary>
+
+- Desenhar o fluxo do menu e as mensagens ao utilizador.
+- Implementar a pesquisa por título, autor e ISBN.
+- Testar a aplicação com utilizadores reais.
+
+</details>
+
+  </TabItem>
+</Tabs>
+
+## Responsabilidades por funcionalidade
+
+A tabela indica quem é a pessoa **responsável (R)** e quem **colabora (C)** em
+cada área da aplicação.
+
+| Funcionalidade | Ana | João | Marta |
+| --- | :---: | :---: | :---: |
+| Registar livros | C | **R** | C |
+| Editar livros | | **R** | C |
+| Remover livros | | **R** | |
+| Pesquisa (título, autor, ISBN) | | C | **R** |
+| Stock por género | C | **R** | |
+| Menu da aplicação | C | | **R** |
+| Documentação | **R** | C | C |
+
+## Como trabalhamos
+
+1. As tarefas são registadas e priorizadas pela coordenação.
+2. Cada alteração é feita num *branch* próprio.
+3. O código é revisto por outro membro antes de ser integrado.
+4. A documentação é atualizada em conjunto com a funcionalidade.
+
+:::tip Convenção de branches
+Use nomes descritivos, por exemplo `funcionalidade/pesquisa-isbn` ou
+`correcao/validacao-titulo`.
+:::
+
