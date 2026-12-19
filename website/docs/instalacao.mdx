@@ -1,0 +1,71 @@
+---
+sidebar_position: 3
+title: Instalação
+---
+
+# Instalação
+
+Guia passo a passo para clonar, configurar e executar o projeto da aplicação de gestão da biblioteca e este site de documentação.
+
+## Pré-requisitos
+
+Antes de começar, garante que tens instalado no teu computador:
+
+- **Git** — para clonar o repositório.
+- **Node.js** (versão LTS recomendada) — necessário para executar o site em Docusaurus.
+- **Python 3** *(ou a linguagem do TP2, ex: Java/C)* — para executar a aplicação de consola da biblioteca.
+
+## 1. Clonar o repositório
+
+Abre o terminal na pasta onde queres guardar o projeto e executa:
+
+```bash
+git clone <URL_DO_REPOSITORIO_GITHUB>
+cd ADC-TI-2026/Biblioteca
+```
+
+## 2. Executar o site de documentação (Docusaurus)
+
+A documentação foi construída com o Docusaurus e encontra-se na pasta `website`.
+
+1. Acede à pasta do site:
+
+   ```bash
+   cd website
+   ```
+
+2. Instala as dependências do projeto:
+
+   ```bash
+   npm install
+   ```
+
+3. Inicia o servidor local de desenvolvimento:
+
+   ```bash
+   npm run start
+   ```
+
+O site deverá abrir automaticamente no navegador em `http://localhost:3000`.
+
+### Resolução de problemas (Windows / PowerShell)
+
+Se ao correr `npm run start` no PowerShell aparecer um erro de segurança (`PSSecurityException` / `running scripts is disabled`), podes resolver de duas formas:
+
+- **Opção A:** Permitir scripts para o teu utilizador no PowerShell:
+  ```powershell
+  Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+  ```
+- **Opção B:** Utilizar o terminal **Command Prompt (`cmd`)** em vez do PowerShell no VS Code.
+
+## 3. Executar a aplicação da biblioteca
+
+*(Substitui o comando abaixo pelo ficheiro principal real do vosso TP2)*
+
+```bash
+cd ..
+# Exemplo em Python:
+python main.py
+```
+
+Depois de iniciar, será apresentado o menu de consola com as opções de gestão do catálogo, pesquisa e stock por género.
