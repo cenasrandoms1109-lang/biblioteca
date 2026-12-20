@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Biblioteca Blog</title>
+        <link>https://cenasrandoms1109-lang.github.io/biblioteca/blog</link>
+        <description>Biblioteca Blog</description>
+        <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>pt</language>
+        <item>
+            <title><![CDATA[Como construímos este site]]></title>
+            <link>https://cenasrandoms1109-lang.github.io/biblioteca/blog/2026/12/16/site-docusaurus</link>
+            <guid>https://cenasrandoms1109-lang.github.io/biblioteca/blog/2026/12/16/site-docusaurus</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Para o TP3 criámos este site com o Docusaurus, para divulgar a aplicação da biblioteca.]]></description>
+            <content:encoded><![CDATA[<p>Para o TP3 criámos este site com o Docusaurus, para divulgar a aplicação da biblioteca.</p>
+<!-- -->
+<p>O site vive no mesmo repositório da aplicação, na pasta <code>website/</code>. Cada membro da equipa ficou com uma parte: a página inicial e a configuração, as funcionalidades, a instalação e a documentação, a página da equipa e o blog. Trabalhámos em branches <code>feature/...</code>, com issues e pull requests para a <code>develop</code>, e só no fim juntámos tudo na <code>main</code>.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[O TP2, a aplicação da biblioteca]]></title>
+            <link>https://cenasrandoms1109-lang.github.io/biblioteca/blog/2026/12/15/tp2-aplicacao</link>
+            <guid>https://cenasrandoms1109-lang.github.io/biblioteca/blog/2026/12/15/tp2-aplicacao</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[No TP2 construímos uma aplicação de consola em Python para gerir uma biblioteca.]]></description>
+            <content:encoded><![CDATA[<p>No TP2 construímos uma aplicação de consola em Python para gerir uma biblioteca.</p>
+<!-- -->
+<p>Dividimos o trabalho em 9 user stories: registar, editar e remover livros, impedir ISBN duplicados, pesquisar por título, autor e ISBN, ver os géneros de um livro e consultar o stock por género. Cada pessoa trabalhou na sua branch e os pull requests foram revistos antes de entrarem na <code>develop</code>. Escrevemos também testes unitários e gerámos a documentação do código com o Sphinx.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[O início do projeto]]></title>
+            <link>https://cenasrandoms1109-lang.github.io/biblioteca/blog/2026/12/14/inicio-do-projeto</link>
+            <guid>https://cenasrandoms1109-lang.github.io/biblioteca/blog/2026/12/14/inicio-do-projeto</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Somos quatro estudantes da UAlg e criámos uma aplicação de gestão de biblioteca em Python.]]></description>
+            <content:encoded><![CDATA[<p>Somos quatro estudantes da UAlg e criámos uma aplicação de gestão de biblioteca em Python.</p>
+<!-- -->
+<p>O projeto nasceu na UC de Ambientes de Desenvolvimento Colaborativo. Começámos por organizar o trabalho em Scrum, com um backlog de user stories no Trello, e usámos Git com branches, issues e pull requests para trabalharmos em paralelo.</p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>
